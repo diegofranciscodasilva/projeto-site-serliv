@@ -1,0 +1,139 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ccc;
+    margin: 0;
+}
+
+.header-principal {
+    background-image: url("images/children.jpg");
+    height: 500px;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Reseta margens e tira os pontos da lista */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 20px; /* Espaçamento interno */
+    
+    /* Ativa o Flexbox */
+    display: flex;
+    
+    /* Empurra os itens para o final (direita) */
+    justify-content: flex-end;
+    
+    /* Alinha verticalmente se houver altura definida */
+    align-items: center;
+}
+
+/* Espaçamento entre os links */
+nav li {
+    margin-left: 20px;
+}
+
+/* Estilo básico para os links */
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    padding: 8px 16px;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Efeito ao passar o mouse */
+nav a:hover {
+    color: #007bff;
+    border-color: #007bff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px); /* Botão sobe levemente */
+}
+
+/* Centraliza o texto do header abaixo da navegação */
+.header-text {
+    text-align: center;
+    padding: 40px 0;
+    color: #fff;
+    margin-top: 150px;
+}
+
+.header-text h1 {
+    text-transform: uppercase;
+    font-size: 46px;
+    text-shadow: 3px 3px 5px #000;
+}
+
+.header-text p {
+    font-size: 25px;
+    text-shadow: 3px 3px 5px #000;
+}
+
+main {
+    width: 80%;
+    margin: auto;
+}
+
+.section-content {
+    background-color: #fff;
+    padding: 20px;
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.section-content img {
+    max-width: 350px;
+    height: auto;
+}
+
+.section-content h2 {
+    margin: 0;
+}
+
+.section-content .card p, .header-content {
+    border-bottom: 2px solid #ccc;
+    padding: 10px;
+    background-color: #eee;
+}
+
+.card {
+    text-align: center;
+}
+
+.footer {
+    height: 80px;
+    line-height: 80px;
+    color: #fff;
+    font-size: 14px;
+    text-align: center;
+    text-shadow: 2px 2px 2px #000;
+    background-color: #6b6c68;
+}
+
+/* Configuração para Celulares (telas até 600px) */
+@media (max-width: 600px) {
+    nav ul {
+        justify-content: center; /* Centraliza no celular */
+        flex-direction: column;  /* Coloca um link embaixo do outro */
+        align-items: center;
+        gap: 15px;               /* Espaçamento entre os botões */
+    }
+
+    nav li {
+        margin-left: 0;          /* Remove a margem lateral no mobile */
+    }
+
+    .section-content {
+        flex-direction: column;  /* Cards ficam um embaixo do outro */
+        align-items: center;
+    }
+
+    .header-text h1 {
+        font-size: 1.5rem;       /* Diminui o título no celular */
+    }
+}
